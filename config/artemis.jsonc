@@ -7,14 +7,10 @@
   // 1. Global Default Model (Applied to all sub-agents unless overridden below)
   // ------------------------------------------------------------------------------
   "default": {
-    "provider": "google",
-    "model": "gemini-3.8-flash",
-    "thinking_level": "medium",
-    "fallback": {
-      "provider": "google",
-      "model": "gemini-3.7-flash",
-      "thinking_level": "medium"
-    }
+    "provider": "openai",
+    "model": "qwen3-vl:8b",
+    "timeout": 180,
+    "fallback": { "provider": "openai", "model": "qwen3-vl:8b" }
   },
 
   // ------------------------------------------------------------------------------
@@ -43,8 +39,8 @@
     },
     "local-ollama": {
       "provider": "openai",
-      "model": "llama3.2-vision",
-      "fallback": { "provider": "openai", "model": "llama3.2-vision" }
+      "model": "qwen3-vl:8b",
+      "fallback": { "provider": "openai", "model": "qwen3-vl:8b" }
     }
   },
 
