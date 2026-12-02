@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="./README.md"><b>English</b></a> •
-  <a href="./README_CN.md">中文文档</a> •
+  <a href="./README_CN.md">Chinese documentation</a> •
   <a href="#workflow-showcase">Workflow Showcase</a> •
   <a href="#quick-start">Quick Start</a> •
   <a href="#mcp-setup">MCP for IDEs</a> •
